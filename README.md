@@ -59,6 +59,22 @@ tests/                         Pruebas unitarias (unittest)
 
 Solo el controlador se comunica con la interfaz de consola. Por eso la consola podría cambiarse por una interfaz gráfica sin tocar las reglas del juego.
 
+## Diagramas
+
+Los diagramas del diseño están en la carpeta [`diagramas/`](diagramas/), en PNG y SVG. Los archivos editables de draw.io están en [`diagramas/drawio/`](diagramas/drawio/).
+
+### Diagrama de flujo
+
+![Diagrama de flujo](diagramas/01-diagrama-de-flujo.png)
+
+### Arquitectura en capas
+
+![Arquitectura en capas](diagramas/02-arquitectura-capas.png)
+
+### Diagrama de componentes (UML)
+
+![Diagrama de componentes UML](diagramas/03-componentes-uml.png)
+
 ## Requisitos cubiertos
 
 | Código | Requisito | Dónde se implementa |
